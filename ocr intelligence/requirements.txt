@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+pandas
+opencv-python
+pillow
+pdf2image
+paddleocr
+paddlepaddle
+tensorflow
+torch
+torchvision
+jellyfish
+ultralytics
